@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Código fuente">
+      <UniqueIdentifier>{5C32CA8D-2F6F-4F60-82C2-A40A26A38730}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Datos">
+      <UniqueIdentifier>{CECCF959-AE9D-41DC-A2D5-B59C820DA84C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp"><Filter>Código fuente</Filter></ClCompile>
+    <ClCompile Include="RegistroCompras.cpp"><Filter>Código fuente</Filter></ClCompile>
+    <ClInclude Include="RegistroCompras.h"><Filter>Código fuente</Filter></ClInclude>
+    <Text Include="CS210_Project_Three_Input_File.txt"><Filter>Datos</Filter></Text>
+    <None Include="frequency.dat"><Filter>Datos</Filter></None>
+    <Text Include="LEEME.txt" />
+  </ItemGroup>
+</Project>

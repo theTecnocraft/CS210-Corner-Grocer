@@ -1,0 +1,33 @@
+﻿Corner Grocer
+CS 210ES — Proyecto III
+Francis Joseph Anton Giler
+
+Cómo ejecutar el programa
+
+1. Extrae el ZIP completo y abre CornerGrocer.sln en Visual Studio con la
+   carga de trabajo «Desarrollo para el escritorio con C++».
+2. Selecciona Release y x64 en la barra superior.
+3. Pulsa Ctrl + F5 para compilar y ejecutar el programa.
+
+El proyecto utiliza C++17 y la biblioteca estándar. Visual Studio toma los
+datos de CS210_Project_Three_Input_File.txt, situado junto a la solución.
+Cada palabra representa una compra. El programa actualiza frequency.dat
+en la carpeta de trabajo antes de mostrar el menú.
+
+Si ejecutas CornerGrocer.exe directamente, abre la consola en la carpeta
+bin\x64\Release. Allí se copia el archivo de entrada durante la compilación.
+
+Prueba rápida
+
+Con el archivo incluido, el menú debe indicar 104 compras de 20 productos.
+Elige 1 y escribe cranberries. La frecuencia es 10. Prueba también Pears (1)
+y Peas (8). Si buscas Mango, el resultado es 0 y la lista queda igual.
+La opción 2 muestra las cantidades, la 3 imprime un asterisco por compra
+y la 4 cierra el programa.
+
+Comprobación opcional
+
+Si tienes Python 3, desde la carpeta de la solución puedes ejecutar
+python pruebas\verificar.py después de compilar en Release x64.
+La prueba compara cada consulta, fila y barra con un recuento independiente
+en una carpeta temporal. Para usar el programa solo necesitas C++.
